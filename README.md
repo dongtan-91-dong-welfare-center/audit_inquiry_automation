@@ -20,6 +20,8 @@ audit_inquiry_automation/
 ├── docs/                 # 아키텍처, 기술 상세, 운영 및 설치 매뉴얼
 ├── tests/                # 단위, 통합, 정확도 테스트
 │   └── data/             # 테스트용 PDF 입력값 및 템플릿
+├── research/
+│   └── ocr_benchmark/    # OCR 프레임워크(Paddle/Easy/Tesseract) 표 인식 벤치마크 (구 test_paddle_ocr)
 ├── main.py               # Streamlit 앱 실행 엔트리포인트
 └── pyproject.toml        # 의존성 및 패키지 관리
 ```
